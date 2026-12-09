@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -o "C:/Temp/wduywa/tb_cpu_isim_beh.exe" -prj "C:/Temp/wduywa/tb_cpu_beh.prj" "work.tb_cpu" 

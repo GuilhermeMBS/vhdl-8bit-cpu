@@ -1,0 +1,3 @@
+vhdl isim_temp "lcd_ctrl.vhd"
+vhdl isim_temp "clk_div.vhd"
+vhdl isim_temp "tb_peripherals.vhd"

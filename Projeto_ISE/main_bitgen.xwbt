@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=C:\Temp\wduywa\main.ncd
+OUTFILE=C:\Temp\wduywa\main.bit
+FAMILY=Spartan3E
+PART=xc3s500e-4fg320
+WORKINGDIR=C:\Temp\wduywa
+LICENSE=WebPack
+USER_INFO=211165492_176193773_0_658
